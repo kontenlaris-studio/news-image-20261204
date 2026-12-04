@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="news-image-20261204 logo">
+  <p><em>One image that sums up 4 December 2026 — CHIPS ON TRIAL.</em></p>
+  <p>
+    <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="Python"></a>
+    <img src="https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="MIT License">
+    <img src="https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="By Kontenlaris Studio">
+  </p>
+</div>
+
 # news-image-20261204
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
